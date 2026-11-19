@@ -22,6 +22,6 @@ Then open http://localhost:8000.
 
 ## Publish on GitHub Pages
 
-The repository is https://github.com/LM-SCM/lmscm2027.github.io. GitHub Pages deploys from the `main` branch (root folder), so every push to `main` updates the live site within a minute or two:
+The repository is https://github.com/lmscm2027/lmscm2027.github.io. GitHub Pages deploys from the `main` branch (root folder), so every push to `main` updates the live site within a minute or two:
 
-https://lm-scm.github.io/lmscm2027.github.io/
+https://lmscm2027.github.io/
