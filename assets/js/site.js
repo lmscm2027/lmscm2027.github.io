@@ -20,17 +20,12 @@
     return '<a href="' + item[0] + '"' + current + ">" + item[1] + "</a>";
   }).join("");
 
-  var logo =
-    '<svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#e8a33d"/>' +
-    '<path d="M8 22 16 9l8 13" fill="none" stroke="#0d2438" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>' +
-    '<circle cx="8" cy="22" r="2.8" fill="#0d2438"/><circle cx="16" cy="9" r="2.8" fill="#0d2438"/><circle cx="24" cy="22" r="2.8" fill="#0d2438"/></svg>';
-
   var header = document.getElementById("site-header");
   if (header) {
     header.outerHTML =
       '<a class="skip" href="#main">Skip to content</a>' +
       '<header class="site-header"><div class="wrap">' +
-      '<a class="brand" href="index.html">' + logo + "<span>LM-SCM <span>2027</span></span></a>" +
+      '<a class="brand" href="index.html">LM-SCM <span>2027</span></a>' +
       '<button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>' +
       '<nav class="nav" id="nav" aria-label="Main">' + links + "</nav>" +
       "</div></header>";
@@ -47,8 +42,9 @@
   if (footer) {
     footer.outerHTML =
       '<footer class="site-footer"><div class="wrap">' +
+      '<p class="foot-brand">LM-SCM <span>2027</span></p>' +
       '<div class="cols3">' +
-      "<div><h4>LM-SCM 2027</h4><p>International Logistics and Supply Chain Congress<br>September 2027 · Istanbul, Türkiye</p></div>" +
+      "<div><h4>Congress</h4><p>International Logistics and Supply Chain Congress<br>September 2027 · Istanbul, Türkiye</p></div>" +
       "<div><h4>Host</h4><p>Department of Industrial Engineering<br>Istanbul University-Cerrahpaşa</p></div>" +
       "<div><h4>Quick links</h4><ul>" +
       '<li><a href="call-for-papers.html">Call for Papers</a></li>' +
