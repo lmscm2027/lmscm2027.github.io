@@ -25,3 +25,7 @@ Then open http://localhost:8000.
 The repository is https://github.com/lmscm2027/lmscm2027.github.io. GitHub Pages deploys from the `main` branch (root folder), so every push to `main` updates the live site within a minute or two:
 
 https://lmscm2027.github.io/
+
+## Congress information workbook
+
+`content/LM-SCM-2027-info.xlsx` holds the congress details (dates, committees, fees, speakers and so on) as tables to fill in. It is listed in `.gitignore`, so it is not published. The pages are updated from it by hand: fill in the yellow cells, then copy the values into the matching pages. Grey rows are format examples and are not real data.
