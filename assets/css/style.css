@@ -249,3 +249,14 @@ tbody td:first-child { font-weight: 700; }
 .site-footer ul { list-style: none; padding: 0; margin: 0; }
 .site-footer li { margin-bottom: 6px; }
 .site-footer .legal { border-top: 1px solid #2c2c2c; margin-top: 40px; padding-top: 18px; font-size: .82rem; color: #8a8a8a; }
+
+/* Committee member lists */
+ul.people li b { display: block; color: var(--black); }
+ul.people .role { display: block; font-size: .78rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--red); margin-top: 2px; }
+ul.people .aff { display: block; font-size: .92rem; color: var(--muted); }
+
+/* Hotels */
+.hotel .dist { color: var(--muted); }
+.card.wide { grid-column: 1 / -1; }
+.card.wide ul.people { columns: 3 260px; column-gap: 32px; }
+.card.wide ul.people li { break-inside: avoid; }
