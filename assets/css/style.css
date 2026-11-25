@@ -253,7 +253,7 @@ tbody td:first-child { font-weight: 700; }
 /* Committee member lists */
 ul.people li b { display: block; color: var(--black); }
 ul.people .role { display: block; font-size: .78rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--red); margin-top: 2px; }
-ul.people .aff { display: block; font-size: .92rem; color: var(--muted); }
+ul.people .aff { display: block; font-size: .92rem; color: var(--muted); margin-top: 4px; }
 
 /* Hotels */
 .hotel .dist { color: var(--muted); }
