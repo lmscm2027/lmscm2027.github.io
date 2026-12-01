@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Previous Congresses — LM-SCM 2027</title>
+  <meta name="description" content="Every International Logistics and Supply Chain Congress since 2003: host cities, universities, partners and dates, with maps of Türkiye and Istanbul.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/site.js" defer></script>
+  <!-- The congress list lives in congress-history.js; edit it there and the maps and table update. -->
+  <script src="assets/js/congress-history.js" defer></script>
+  <script src="assets/js/congress-maps-geo.js" defer></script>
+  <script src="assets/js/previous-congresses.js" defer></script>
+</head>
+<body>
+<div id="site-header"></div>
+
+<main id="main">
+  <section class="banner">
+    <div class="wrap">
+      <h1>Previous Congresses</h1>
+      <p>LM-SCM 2027 is the 25th International Logistics and Supply Chain Congress, a series organized with the Logistics Association (LODER) every year since 2003.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="facts" id="history-facts"></div>
+
+      <h2>Across Türkiye</h2>
+      <p>Each congress is hosted by a Turkish university together with LODER and at least one partner institution from abroad. The circles show how many congresses each city has hosted.</p>
+      <figure class="map-figure">
+        <div class="map-scroll">
+          <svg class="map map-turkey" id="map-turkey" role="img" aria-label="Map of Türkiye showing the cities that have hosted LM-SCM: Istanbul, Izmir, Gaziantep, Çeşme, Denizli and Nevşehir"></svg>
+        </div>
+        <figcaption>
+          <span class="map-key"><i class="dot"></i>Congresses held in the city</span>
+          <span class="map-key"><i class="ring"></i>LM-SCM 2027</span>
+          <span>Çeşme is in İzmir province. The 2013 congress, hosted by Kayseri Melikşah University, met in Nevşehir.</span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="wrap">
+      <h2>In Istanbul</h2>
+      <p>Istanbul has hosted more congresses than any other city. Until 2014 the congress met in city hotels, mostly around Taksim. Since 2017 it has been held on the host university's own campus, on both sides of the Bosphorus.</p>
+      <figure class="map-figure">
+        <div class="map-scroll">
+          <svg class="map map-istanbul" id="map-istanbul" role="img" aria-label="District map of Istanbul showing the venue of every LM-SCM congress held in the city"></svg>
+        </div>
+        <figcaption>
+          <span class="map-key"><i class="sq"></i>Hotel</span>
+          <span class="map-key"><i class="dot"></i>University campus</span>
+          <span class="map-key"><i class="approx"></i>Campus not recorded, shown at the university's main campus</span>
+          <span class="map-key"><i class="ring"></i>LM-SCM 2027</span>
+          <span class="map-key"><i class="area"></i>District that has hosted</span>
+        </figcaption>
+      </figure>
+      <div class="table-wrap">
+        <table class="history-table">
+          <thead><tr><th>Year</th><th>Venue</th><th>District</th><th>Side</th></tr></thead>
+          <tbody id="istanbul-list"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2>All congresses</h2>
+      <div class="table-wrap">
+        <table class="history-table">
+          <thead><tr><th>Year</th><th>Congress</th><th>Dates</th><th>City</th><th>Host university</th><th>Partner institutions</th></tr></thead>
+          <tbody id="congress-table"></tbody>
+        </table>
+      </div>
+      <p class="map-credit">Map data: Natural Earth; Istanbul districts © OpenStreetMap contributors (ODbL).</p>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer"></div>
+</body>
+</html>

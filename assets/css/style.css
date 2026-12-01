@@ -85,7 +85,7 @@ p { margin: 0 0 1em; }
   padding: 9px 16px; font: inherit; font-size: .9rem; font-weight: 700; cursor: pointer;
 }
 
-@media (max-width: 1100px) {
+@media (max-width: 1200px) {
   .nav-toggle { display: block; }
   .site-header .wrap { flex-wrap: wrap; }
   .nav { display: none; width: 100%; flex-direction: column; gap: 0; padding: 0 0 14px; }
@@ -260,3 +260,43 @@ ul.people .aff { display: block; font-size: .92rem; color: var(--muted); margin-
 .card.wide { grid-column: 1 / -1; }
 .card.wide ul.people { columns: 3 260px; column-gap: 32px; }
 .card.wide ul.people li { break-inside: avoid; }
+
+/* ---------- Previous congresses (maps and history table) ---------- */
+
+.map-figure { margin: 28px 0 0; }
+.map-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.map { display: block; width: 100%; height: auto; background: #eef1f3; }
+.map-turkey { min-width: 640px; }
+.map-istanbul { min-width: 720px; }
+.map .m-other { fill: #e2e5e7; stroke: #fff; stroke-width: .8; }
+.map .m-land { fill: var(--white); stroke: var(--black); stroke-width: 1.3; stroke-linejoin: round; }
+.map .m-districts path { fill: var(--white); stroke: #c9ced2; stroke-width: .7; fill-rule: evenodd; }
+.map .m-districts path.host { fill: #fde6e7; }
+.map .m-sea { font: 600 11px var(--sans); letter-spacing: .3em; text-transform: uppercase; fill: #8a9297; }
+.map .m-continent { font: 800 30px var(--sans); letter-spacing: .3em; fill: #d3d8db; }
+.map .m-dname { font: 600 10px var(--sans); letter-spacing: .08em; fill: #8a9297; }
+.map .m-dot { fill: var(--red); stroke: var(--white); stroke-width: 2; }
+.map .m-dot.approx { fill: var(--white); stroke: var(--red); stroke-width: 2.4; stroke-dasharray: 4 3; }
+.map .m-next { fill: none; stroke: var(--red); stroke-width: 2; stroke-dasharray: 4 4; }
+.map .m-num { font: 800 15px var(--sans); fill: var(--white); dominant-baseline: central; pointer-events: none; }
+.map-istanbul .m-num { font-size: 12px; }
+.map .m-num.approx { fill: var(--red); }
+.map .m-name { font: 800 17px var(--sans); letter-spacing: -.02em; fill: var(--black); paint-order: stroke; stroke: var(--white); stroke-width: 4px; stroke-linejoin: round; }
+.map .m-years { font: 600 12px var(--sans); fill: var(--muted); paint-order: stroke; stroke: var(--white); stroke-width: 4px; stroke-linejoin: round; }
+.map .m-name.sm { font-size: 14px; }
+.map .m-years.sm { font-size: 11.5px; }
+.map-figure figcaption { display: flex; flex-wrap: wrap; gap: 8px 22px; margin-top: 14px; font-size: .88rem; color: var(--muted); align-items: center; }
+.map-key { display: inline-flex; align-items: center; gap: 8px; }
+.map-key i { display: inline-block; width: 13px; height: 13px; flex: none; }
+.map-key i.dot { background: var(--red); border-radius: 50%; }
+.map-key i.sq { background: var(--red); }
+.map-key i.approx { border: 2px dashed var(--red); border-radius: 50%; }
+.map-key i.ring { border: 2px dashed var(--red); border-radius: 50%; width: 17px; height: 17px; }
+.map-key i.area { background: #fde6e7; border: 1px solid #c9ced2; }
+.history-table { margin-top: 28px; font-size: .95rem; }
+.history-table td { vertical-align: top; }
+.history-table .muted { color: var(--muted); font-weight: 400; white-space: nowrap; }
+.history-table tr.next td { background: #fde6e7; }
+.history-table tr.next td:first-child { color: var(--red); }
+.section.alt .history-table tr.next td { background: var(--white); }
+.map-credit { margin-top: 24px; font-size: .82rem; color: var(--muted); }

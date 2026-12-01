@@ -10,6 +10,7 @@
     ["submission.html", "Submission"],
     ["registration.html", "Registration"],
     ["venue.html", "Venue & Travel"],
+    ["previous-congresses.html", "Previous Congresses"],
     ["contact.html", "Contact"]
   ];
 
