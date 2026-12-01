@@ -6,7 +6,7 @@ Static site for the LM-SCM 2027 congress, hosted by the Department of Industrial
 
 - `index.html`, `call-for-papers.html`, `dates.html`, `committees.html`, `submission.html`, `registration.html`, `venue.html`, `previous-congresses.html`, `contact.html`: one file per page.
 - `assets/css/style.css`: all styling. Colours are defined at the top under `:root`.
-- `assets/js/site.js`: the header menu and footer, shared by every page. Edit the `NAV` list there to change the menu.
+- `assets/js/site.js`: the header menu and footer, shared by every page. Edit the `NAV` list there to change the menu: pages are grouped under Papers, Attend and About dropdowns, and the logo links to Home.
 - `assets/js/congress-history.js`: every congress since 2003, one line each, plus the host cities and the Istanbul venues. The Previous Congresses page draws its maps and tables from this file, so a correction or a new year goes here.
 - `assets/js/congress-maps-geo.js`: the map outlines (Türkiye from Natural Earth, Istanbul districts from OpenStreetMap), already projected. Generated data; not edited by hand.
 - `assets/js/previous-congresses.js`: draws the maps and tables on the Previous Congresses page.
