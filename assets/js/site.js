@@ -44,7 +44,7 @@
       '<footer class="site-footer"><div class="wrap">' +
       '<p class="foot-brand">LM-SCM <span>2027</span></p>' +
       '<div class="cols3">' +
-      "<div><h4>Congress</h4><p>International Logistics and Supply Chain Congress<br>11–12 October 2027 · Istanbul, Türkiye</p></div>" +
+      "<div><h4>Congress</h4><p>International Logistics and Supply Chain Congress<br>14–15 October 2027 · Istanbul, Türkiye</p></div>" +
       "<div><h4>Host</h4><p>Department of Industrial Engineering<br>Istanbul University-Cerrahpaşa</p></div>" +
       "<div><h4>Quick links</h4><ul>" +
       '<li><a href="call-for-papers.html">Call for Papers</a></li>' +
